@@ -32,6 +32,8 @@ I am a Bachelor's student in Artificial Intelligence at Houston Community Colleg
 - [Model Evaluation – Titanic Dataset](https://github.com/VivianaZam/L07-Model-Evaluation) — A Python and Scikit-learn project evaluating Logistic Regression performance using confusion matrices, precision, recall, F1-score, classification reports, and cross-validation.
 - [Unsupervised Learning – Clustering and PCA](https://github.com/VivianaZam/L10-Unsupervised-Learning) — A collaborative Python and Scikit-learn project exploring K-Means clustering, customer segmentation, the Elbow Method, and Principal Component Analysis (PCA).
 - [Hyperparameter Tuning and AutoML](https://github.com/VivianaZam/L11-Hyperparameter-Tuning-and-AutoML) — A collaborative machine learning project exploring Random Forest classification, Grid Search, Random Search, cross-validation, and automated model selection using AutoGluon.
+- [NeuralCrew – Telco Customer Churn Final Project](https://github.com/VivianaZam/NeuralCrew-Telco-Customer-Churn-Final-Project) — A collaborative machine learning final project showcasing my individual contributions to data preprocessing, feature engineering, correlation analysis, model evaluation, and technical documentation.
+
 
 ## Portfolio Development
 This portfolio brings together completed coursework and projects. Additional project notebooks, documentation, and visual results will be organized here as they are reviewed.
