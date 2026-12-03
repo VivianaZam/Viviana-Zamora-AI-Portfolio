@@ -34,5 +34,4 @@ This portfolio brings together completed coursework and projects. Additional pro
 
 ## Contact
 - GitHub: https://github.com/VivianaZam
-- Professional email: To be added
-- LinkedIn: To be added
+- Professional email: zamora.vivi08@gmail.com
