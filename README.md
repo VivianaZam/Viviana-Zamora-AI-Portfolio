@@ -31,6 +31,7 @@ I am a Bachelor's student in Artificial Intelligence at Houston Community Colleg
 - [Regression and Classification – Titanic Dataset](https://github.com/VivianaZam/L06-Regression-and-Classification) — A Python and Scikit-learn project using Linear Regression to predict passenger fares and Logistic Regression to predict passenger survival.
 - [Model Evaluation – Titanic Dataset](https://github.com/VivianaZam/L07-Model-Evaluation) — A Python and Scikit-learn project evaluating Logistic Regression performance using confusion matrices, precision, recall, F1-score, classification reports, and cross-validation.
 - [Unsupervised Learning – Clustering and PCA](https://github.com/VivianaZam/L10-Unsupervised-Learning) — A collaborative Python and Scikit-learn project exploring K-Means clustering, customer segmentation, the Elbow Method, and Principal Component Analysis (PCA).
+- [Hyperparameter Tuning and AutoML](https://github.com/VivianaZam/L11-Hyperparameter-Tuning-and-AutoML) — A collaborative machine learning project exploring Random Forest classification, Grid Search, Random Search, cross-validation, and automated model selection using AutoGluon.
 
 ## Portfolio Development
 This portfolio brings together completed coursework and projects. Additional project notebooks, documentation, and visual results will be organized here as they are reviewed.
