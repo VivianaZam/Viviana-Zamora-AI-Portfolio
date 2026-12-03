@@ -29,6 +29,7 @@ I am a Bachelor's student in Artificial Intelligence at Houston Community Colleg
 - [Machine Learning Workflow and Model Evaluation](https://github.com/VivianaZam/ITAI_ML_FIRSTrEPO_VIVIANAZAMORA/blob/main/Module_03_Lab_Exercise.ipynb) — A Python and Scikit-learn project exploring the machine learning lifecycle, exploratory data analysis, feature selection, Logistic Regression, Decision Trees, model evaluation, and confusion matrices using the Wine dataset.
 - [Telco Customer Churn Data Analysis](https://github.com/VivianaZam/Telco-Customer-Churn-Data-Analysis) — A collaborative Python project using Pandas and Scikit-learn to explore and preprocess IBM Telco Customer Churn data, including data cleaning, exploratory analysis, feature preparation, and machine learning readiness.
 - [Regression and Classification – Titanic Dataset](https://github.com/VivianaZam/L06-Regression-and-Classification) — A Python and Scikit-learn project using Linear Regression to predict passenger fares and Logistic Regression to predict passenger survival.
+- [Model Evaluation – Titanic Dataset](https://github.com/VivianaZam/L07-Model-Evaluation) — A Python and Scikit-learn project evaluating Logistic Regression performance using confusion matrices, precision, recall, F1-score, classification reports, and cross-validation.
 
 ## Portfolio Development
 This portfolio brings together completed coursework and projects. Additional project notebooks, documentation, and visual results will be organized here as they are reviewed.
